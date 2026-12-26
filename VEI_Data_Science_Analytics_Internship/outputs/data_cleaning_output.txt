@@ -1,0 +1,26 @@
+Original data:
+     age        city   income
+0  22.0     Chennai  25000.0
+1  25.0  Villupuram  32000.0
+2   NaN     Chennai  28000.0
+3  28.0        None      NaN
+4  25.0  Villupuram  32000.0
+5  31.0       Salem  41000.0
+
+Cleaned data:
+     age        city   income  age_scaled  income_scaled
+0  22.0     Chennai  25000.0    0.000000         0.0000
+1  25.0  Villupuram  32000.0    0.333333         0.4375
+2  26.5     Chennai  28000.0    0.500000         0.1875
+3  28.0     Chennai  30000.0    0.666667         0.3125
+5  31.0       Salem  41000.0    1.000000         1.0000
+
+Encoded data:
+     age   income  age_scaled  ...  city_Chennai  city_Salem  city_Villupuram
+0  22.0  25000.0    0.000000  ...             1           0                0
+1  25.0  32000.0    0.333333  ...             0           0                1
+2  26.5  28000.0    0.500000  ...             1           0                0
+3  28.0  30000.0    0.666667  ...             1           0                0
+5  31.0  41000.0    1.000000  ...             0           1                0
+
+[5 rows x 7 columns]

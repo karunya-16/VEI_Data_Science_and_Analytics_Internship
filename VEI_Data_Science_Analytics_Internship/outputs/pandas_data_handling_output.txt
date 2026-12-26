@@ -1,0 +1,41 @@
+Preview:
+     product region  units_sold  unit_price  revenue
+0  Notebook  North          30          50     1500
+1       Pen  South          80          10      800
+2  Notebook  South          25          50     1250
+3    Pencil  North          50           8      400
+4       Pen  North          60          10      600
+
+Data types:
+ product       object
+region        object
+units_sold     int64
+unit_price     int64
+revenue        int64
+dtype: object
+
+Summary:
+        units_sold  unit_price      revenue
+count    6.000000    6.000000     6.000000
+mean    48.333333   22.666667   818.333333
+std     20.165978   21.191193   465.635766
+min     25.000000    8.000000   360.000000
+25%     33.750000    8.500000   450.000000
+50%     47.500000   10.000000   700.000000
+75%     57.500000   40.000000  1137.500000
+max     80.000000   50.000000  1500.000000
+
+Revenue by product:
+ product
+Notebook    2750
+Pen         1400
+Pencil       760
+Name: revenue, dtype: int64
+
+North region:
+     product region  units_sold  unit_price  revenue
+0  Notebook  North          30          50     1500
+4       Pen  North          60          10      600
+3    Pencil  North          50           8      400
+
+Saved pandas_sales_output.csv

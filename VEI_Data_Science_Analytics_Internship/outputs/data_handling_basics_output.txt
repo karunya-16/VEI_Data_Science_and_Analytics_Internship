@@ -1,5 +1,0 @@
-Number of records: 4
-Average score: 84.25
-Department averages:
-  Sales: 79.00
-  Analytics: 89.50

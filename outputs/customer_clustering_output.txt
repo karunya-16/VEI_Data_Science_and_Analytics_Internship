@@ -1,0 +1,21 @@
+Cluster assignments:
+     annual_spend  visits_per_month  cluster
+0             15                 1        0
+1             18                 2        0
+2             20                 2        0
+3             22                 3        0
+4             25                 3        0
+5             65                 8        1
+6             70                 9        1
+7             72                 8        1
+8             75                10        1
+9             80                 9        1
+10            35                 4        2
+11            40                 5        2
+
+Cluster profiles:
+          annual_spend  visits_per_month
+cluster                                
+0                20.0               2.2
+1                72.4               8.8
+2                37.5               4.5

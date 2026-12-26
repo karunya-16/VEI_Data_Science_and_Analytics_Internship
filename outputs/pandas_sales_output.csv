@@ -1,0 +1,7 @@
+product,region,units_sold,unit_price,revenue
+Notebook,North,30,50,1500
+Pen,South,80,10,800
+Notebook,South,25,50,1250
+Pencil,North,50,8,400
+Pen,North,60,10,600
+Pencil,South,45,8,360

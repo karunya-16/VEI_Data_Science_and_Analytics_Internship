@@ -1,0 +1,19 @@
+
+delivery_days
+Mean: 3.4
+Median: 3.0
+Mode: [2, 3]
+Standard deviation: 1.35
+Minimum / Maximum: 2 / 6
+
+customer_rating
+Mean: 4.1
+Median: 4.15
+Mode: [3.2, 3.5, 3.8, 3.9, 4.1, 4.2, 4.3, 4.5, 4.7, 4.8]
+Standard deviation: 0.51
+Minimum / Maximum: 3.2 / 4.8
+
+Correlation:
+                  delivery_days  customer_rating
+delivery_days          1.00000         -0.98051
+customer_rating       -0.98051          1.00000
